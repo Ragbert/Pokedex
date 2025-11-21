@@ -26,22 +26,8 @@ Es un proyecto ideal para practicar consumo de APIs, manejo de listas y diseño 
 * **React / Ionic / JavaScript** (dependiendo del stack que uses)
 * HTML5
 * CSS3
+* JavaScript
 
-## 📂 Estructura del Proyecto
-
-```
-/project-root
-│── src
-│   ├── components
-│   ├── pages
-│   ├── data
-│   │   └── pokemons.json
-│   ├── assets
-│   └── App.jsx
-│── public
-│── package.json
-│── README.md
-```
 
 ## 📄 Ejemplo de Formato de Pokémon
 
@@ -56,29 +42,9 @@ Es un proyecto ideal para practicar consumo de APIs, manejo de listas y diseño 
 }
 ```
 
-## ▶️ Cómo Ejecutar el Proyecto
-
-1. Instala las dependencias:
-
-```
-npm install
-```
-
-2. Ejecuta el servidor de desarrollo:
-
-```
-npm start
-```
-
-3. Abre en tu navegador:
-
-```
-http://localhost:3000
-```
-
 ## 🌟 Funcionalidades Futuras
 
-* Buscador por nombre o tipo.
+* Buscador por tipo.
 * Favoritos.
 * Más Pokémon.
 * Animaciones y mejor UI.
@@ -87,6 +53,4 @@ http://localhost:3000
 
 Proyecto desarrollado por **Ragbert Francisco Polanco de Jesús**.
 
-## 📜 Licencia
 
-Este proyecto es de uso libre y educativo.
