@@ -23,7 +23,6 @@ Es un proyecto ideal para practicar consumo de APIs, manejo de listas y diseño 
 
 ## 🛠️ Tecnologías Utilizadas
 
-* **React / Ionic / JavaScript** (dependiendo del stack que uses)
 * HTML5
 * CSS3
 * JavaScript
@@ -52,5 +51,6 @@ Es un proyecto ideal para practicar consumo de APIs, manejo de listas y diseño 
 ## 👨‍💻 Autor
 
 Proyecto desarrollado por **Ragbert Francisco Polanco de Jesús**.
+
 
 
